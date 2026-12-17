@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="vi" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Học sinh dùng mạng xã hội thông minh — Hà Khánh Huyền 9A3</title>
+    <link rel="stylesheet" href="./src/styles/congb-theme.css" />
+    <script src="./node_modules/gsap/dist/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="100"
+      data-width="1920"
+      data-height="1080"
+    >
+      <!-- Persistent 3D Planet Canvas (Intro & Outro) -->
+      <canvas id="three-canvas" class="three-canvas"></canvas>
+
+      <!-- Scene 1: Intro -->
+      <section id="scene-1" class="scene clip" data-start="0" data-duration="16.5" data-track-index="0">
+        <div class="scene-bg starfield"></div>
+        <div class="floating-icons">
+          <div id="orb-fb" class="social-orb" style="top: 85px; left: 115px;"><img src="./assets/images/img_icon_fb.svg" alt="Facebook" /></div>
+          <div id="orb-tt" class="social-orb" style="top: 95px; right: 115px;"><img src="./assets/images/img_icon_tt.svg" alt="TikTok" /></div>
+          <div id="orb-yt" class="social-orb" style="bottom: 105px; left: 135px;"><img src="./assets/images/img_icon_yt.svg" alt="YouTube" /></div>
+          <div id="orb-ig" class="social-orb" style="bottom: 115px; right: 135px;"><img src="./assets/images/img_icon_ig.svg" alt="Instagram" /></div>
+        </div>
+        <div class="intro-overlay">
+          <div class="planet-badge">✦ HÀNH TINH SỐ CỦA RIÊNG BẠN ✦</div>
+          <h1 class="intro-title">HỌC SINH DÙNG MẠNG XÃ HỘI THÔNG MINH</h1>
+          <div class="intro-author-pill">Design by: Hà Khánh Huyền - lớp 9A3</div>
+        </div>
+      </section>
+
+      <!-- Scene 2: Tinh hà tri thức -> Mặt trái & Cạm bẫy -->
+      <section id="scene-2" class="scene clip" data-start="16.5" data-duration="23" data-track-index="0">
+        <!-- Pha 1: Tinh hà tri thức khổng lồ -->
+        <div id="s2-phase-1" class="s2-phase s2-phase-1">
+          <div class="scene-bg s2-bright-bg"></div>
+          <div class="scene-bg starfield"></div>
+          <div class="galaxy-vortex">
+            <div class="galaxy-ring galaxy-ring-1"></div>
+            <div class="galaxy-ring galaxy-ring-2"></div>
+          </div>
+          <div class="galaxy-chip" style="top: 175px; left: 160px;">✦ Kho tri thức số</div>
+          <div class="galaxy-chip" style="top: 185px; right: 160px;">✦ Học ngoại ngữ</div>
+          <div class="galaxy-chip" style="bottom: 195px; left: 180px;">✦ Kết nối bạn bè</div>
+          <div class="galaxy-chip" style="bottom: 195px; right: 180px;">✦ Sáng tạo nội dung</div>
+          <span class="scene-kicker kicker-sky" style="background: rgba(125, 211, 252, 0.2); color: #bae6fd; border-color: rgba(125, 211, 252, 0.5);">✦ TINH HÀ TRI THỨC KHỔNG LỒ ✦</span>
+          <div class="knowledge-frame">
+            <img src="./assets/images/img_knowledge_hub.jpg" alt="Kho tri thức số" />
+          </div>
+          <h2 class="knowledge-title">Học tập &amp; Kết nối không giới hạn</h2>
+          <p class="knowledge-sub">Mạng xã hội mở ra cả một tinh hà tri thức nếu ta biết chọn lọc</p>
+        </div>
+
+        <!-- Pha 2: Mặt trái & Cạm bẫy (Phone Feed + Showcase + HUD) -->
+        <div id="s2-phase-2" class="s2-phase s2-phase-2">
+          <div class="scene-bg scene-2-bg"></div>
+          <div class="scene-bg starfield"></div>
+          <header class="scene-header">
+            <div>
+              <span class="scene-kicker kicker-rose">⚠ Cảnh báo tín hiệu nhiễu</span>
+              <h2 class="scene-title-lg">Mặt trái &amp; Cạm bẫy trên mạng xã hội</h2>
+            </div>
+          </header>
+          <div class="s2-split">
+            <div class="phone-mockup">
+              <div class="phone-screen">
+                <div class="phone-notch"></div>
+                <div class="phone-statusbar">
+                  <span id="phone-clock">23:15</span>
+                  <span id="phone-screentime" class="phone-screentime-pill">Screen: 1h 20m</span>
+                </div>
+                <div id="phone-feed-track" class="phone-feed-track">
+                  <div class="feed-post">
+                    <img src="./assets/images/img_trap_reels.jpg" alt="Video ngắn" />
+                    <div class="feed-post-meta"><span>▶ Video ngắn</span><span class="feed-stats">♥ 48.2K</span></div>
+                  </div>
+                  <div class="feed-post">
+                    <img src="./assets/images/img_trap_fakenews.jpg" alt="Tin giả" />
+                    <div class="feed-post-meta"><span>⚠ Tin nóng</span><span class="feed-stats">↻ 99K</span></div>
+                  </div>
+                  <div class="feed-post">
+                    <img src="./assets/images/img_trap_peerpressure.jpg" alt="Áp lực đồng trang lứa" />
+                    <div class="feed-post-meta"><span>✦ Cuộc sống ảo</span><span class="feed-stats">★ 12K</span></div>
+                  </div>
+                  <div class="feed-post">
+                    <img src="./assets/images/img_trap_cyberbully.jpg" alt="Bạo lực mạng" />
+                    <div class="feed-post-meta"><span>✖ Bình luận ác ý</span><span class="feed-stats">99+</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="trap-showcase" class="trap-showcase">
+              <div id="trap-slide-1" class="trap-slide">
+                <img src="./assets/images/img_trap_reels.jpg" alt="Video ngắn cuốn trôi giờ ôn bài" />
+                <div class="trap-caption">
+                  <h3>1. Cuốn trôi hàng giờ ôn bài</h3>
+                  <p>Video ngắn liên tục dễ khiến ta đánh mất sự tập trung và giấc ngủ.</p>
+                </div>
+              </div>
+              <div id="trap-slide-2" class="trap-slide">
+                <img src="./assets/images/img_trap_fakenews.jpg" alt="Tin giả lan truyền" />
+                <div class="trap-caption">
+                  <h3>2. Tin giả lan truyền chóng mặt</h3>
+                  <p>Thông tin sai lệch chưa kiểm chứng gây hiểu nhầm và hoang mang.</p>
+                </div>
+              </div>
+              <div id="trap-slide-3" class="trap-slide">
+                <img src="./assets/images/img_trap_peerpressure.jpg" alt="Áp lực đồng trang lứa" />
+                <div class="trap-caption">
+                  <h3>3. Áp lực đồng trang lứa</h3>
+                  <p>So sánh bản thân với cuộc sống hào nhoáng ảo dễ tạo cảm giác tự ti.</p>
+                </div>
+              </div>
+              <div id="trap-slide-4" class="trap-slide">
+                <img src="./assets/images/img_trap_cyberbully.jpg" alt="Bạo lực mạng" />
+                <div class="trap-caption">
+                  <h3>4. Bạo lực mạng âm thầm</h3>
+                  <p>Bình luận ác ý và bắt nạt trực tuyến ảnh hưởng nặng nề đến tâm lý.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scene 3: Quy tắc 3K (Bình minh Tinh Hà + 3 Chương tương tác) -->
+      <section id="scene-3" class="scene scene-3 clip" data-start="39.5" data-duration="36" data-track-index="0">
+        <div class="scene-bg scene-3-bg"></div>
+        <header class="scene-header">
+          <div>
+            <span class="scene-kicker kicker-sky">✦ La bàn công dân số ✦</span>
+            <h2 class="scene-title-lg" style="color: #0f172a;">Quy tắc 3K dùng mạng thông minh</h2>
+          </div>
+        </header>
+
+        <!-- Opener 3K -->
+        <div id="s3-opener" class="s3-opener">
+          <h3 class="s3-opener-title">3 Nguyên Tắc Vàng</h3>
+          <div class="s3-opener-pills">
+            <span class="s3-mini-pill">K1 · Kiểm chứng</span>
+            <span class="s3-mini-pill">K2 · Kiểm soát thời gian</span>
+            <span class="s3-mini-pill">K3 · Kết nối văn minh</span>
+          </div>
+        </div>
+
+        <!-- Chapter K1: Facebook Clone (Kiểm chứng trước khi chia sẻ) -->
+        <div id="k-chap-1" class="k-chapter">
+          <div class="k-char-frame">
+            <img src="./assets/images/congb_animated.png" alt="CONGB Kiểm chứng thông tin" />
+          </div>
+          <div class="k-ui-panel">
+            <div class="k-badge-float" style="background: #1877f2;">K1 · Kiểm chứng</div>
+            <div class="fb-app">
+              <div class="fb-nav">
+                <div class="fb-nav-left">
+                  <div class="fb-logo">f</div>
+                  <div class="fb-search">🔍 Tìm kiếm trên Facebook</div>
+                </div>
+                <div class="fb-nav-center">
+                  <span class="active">🏠</span><span>🎬</span><span>🛒</span><span>👥</span><span>🎮</span>
+                </div>
+                <div class="fb-nav-right">
+                  <div class="fb-circle-btn">⋮⋮⋮</div>
+                  <div class="fb-circle-btn">💬</div>
+                  <div class="fb-circle-btn">🔔</div>
+                </div>
+              </div>
+              <div class="fb-body">
+                <div class="fb-sidebar">
+                  <div class="fb-side-item">👤 Học sinh 9A3</div>
+                  <div class="fb-side-item">✨ Meta AI</div>
+                  <div class="fb-side-item">👥 Bạn bè</div>
+                  <div class="fb-side-item">🕒 Kỷ niệm</div>
+                  <div class="fb-side-item">🔖 Đã lưu</div>
+                  <div class="fb-side-item" style="background: #e7f3ff; color: #1877f2;">🏘 Nhóm lớp 9A3</div>
+                </div>
+                <div class="fb-feed-card">
+                  <div class="fb-post-header">
+                    <div class="fb-avatar">?</div>
+                    <div>
+                      <div style="font-weight: 800;">Tin đồn Mạng xã hội</div>
+                      <div style="font-size: 13px; color: #65676b;">Vừa xong · 🌐</div>
+                    </div>
+                  </div>
+                  <div class="fb-post-box" style="position: relative;">
+                    <div id="k1-fake-stamp" class="fb-fake-stamp">✖ TIN GIẢ · DỪNG CHIA SẺ</div>
+                    <div style="font-size: 22px; font-weight: 800; color: #0f172a;">“NÓNG: Rồng vàng 2012 sẽ được miễn kì thi vào THPT, tất cả được tuyển thẳng!”</div>
+                    <div style="font-size: 16px; color: #475569;">Chưa có văn bản chính thức từ Sở GD&amp;ĐT — cần kiểm chứng trước khi tin và chia sẻ.</div>
+                  </div>
+                  <div class="fb-post-actions">
+                    <span>👍 Thích (26)</span>
+                    <span>💬 Bình luận (29)</span>
+                    <span id="k1-share-btn" style="color: #dc2626;">🚫 Không chia sẻ</span>
+                  </div>
+                </div>
+                <div class="fb-sidebar">
+                  <div class="fb-right-card">
+                    <div style="font-weight: 800; color: #65676b;">Gợi ý kiểm chứng</div>
+                    <div style="font-size: 14px; color: #334155;">✔ Kiểm tra trang chủ Sở GD&amp;ĐT</div>
+                    <div style="font-size: 14px; color: #334155;">✔ Không bấm chia sẻ tin đồn</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter K2: TikTok Clone (Kiểm soát thời gian) -->
+        <div id="k-chap-2" class="k-chapter">
+          <div class="k-char-frame">
+            <img src="./assets/images/congb_animated.png" alt="CONGB Kiểm soát thời gian" />
+          </div>
+          <div class="k-ui-panel">
+            <div class="k-badge-float" style="background: #fe2c55;">K2 · Kiểm soát thời gian</div>
+            <div class="tt-app">
+              <div class="tt-sidebar">
+                <div class="tt-logo">♪ TikTok</div>
+                <div class="tt-search">🔍 Tìm kiếm</div>
+                <div class="tt-nav-item active">🏠 Đề xuất</div>
+                <div class="tt-nav-item">🧭 Khám phá</div>
+                <div class="tt-nav-item">👥 Đã follow</div>
+                <div class="tt-nav-item">📺 LIVE</div>
+                <div class="tt-nav-item">➕ Tải lên</div>
+                <div class="tt-nav-item">👤 Hồ sơ</div>
+                <div class="tt-btn-red">⏱ Giới hạn: 30p/ngày</div>
+              </div>
+              <div class="tt-stage">
+                <div class="tt-video-card">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-weight: 800;">🔕 Tắt thông báo</span>
+                    <div class="dnd-switch"><div id="k2-dnd-knob" class="dnd-knob"></div></div>
+                  </div>
+                  <div id="k2-notif-toast" class="tt-notif-toast">🔔 12 thông báo mới đang chờ...</div>
+                  <div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center;">
+                    <div id="k2-timer-text" style="font-size: 46px; font-weight: 900; color: #fde68a;">30:00</div>
+                    <div class="tt-wave-bars">
+                      <div class="tt-wave-bar"></div>
+                      <div class="tt-wave-bar"></div>
+                      <div class="tt-wave-bar"></div>
+                      <div class="tt-wave-bar"></div>
+                      <div class="tt-wave-bar"></div>
+                    </div>
+                    <div style="font-size: 23px; font-weight: 800;">Đặt giới hạn mỗi ngày</div>
+                    <div style="font-size: 16px; color: #cbd5e1;">Dành thời gian cho giấc ngủ &amp; đời thực</div>
+                  </div>
+                  <div style="font-size: 15px; font-weight: 700; color: #fde68a;">@lop9a3.study · #3KThongMinh</div>
+                </div>
+                <div class="tt-right-actions">
+                  <div><div id="k2-heart" class="tt-action-circle">♥</div><div>581K</div></div>
+                  <div><div class="tt-action-circle">💬</div><div>5048</div></div>
+                  <div><div class="tt-action-circle">🔖</div><div>22.3K</div></div>
+                  <div><div class="tt-action-circle">↗</div><div>956K</div></div>
+                </div>
+                <div class="tt-progress-wrap">
+                  <div class="screentime-bar-fill"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter K3: Instagram Clone (Kết nối văn minh & bảo mật) -->
+        <div id="k-chap-3" class="k-chapter">
+          <div class="k-char-frame">
+            <img src="./assets/images/congb_animated.png" alt="CONGB Kết nối văn minh" />
+          </div>
+          <div class="k-ui-panel">
+            <div class="k-badge-float" style="background: linear-gradient(135deg, #f59e0b, #ec4899);">K3 · Văn minh &amp; Bảo mật</div>
+            <div class="ig-app">
+              <div class="ig-sidebar">
+                <span>📷</span><span>🏠</span><span>🎬</span><span>✈</span><span>🔍</span><span>♡</span><span>⊕</span><span>👤</span>
+              </div>
+              <div class="ig-main">
+                <div class="ig-post">
+                  <div class="ig-post-head">
+                    <span>✦ lop.9a3.official · 2 giờ</span>
+                    <span style="color: #0095f6;">Đang theo dõi</span>
+                  </div>
+                  <div class="ig-post-canvas">
+                    <div style="font-size: 26px; font-weight: 800; color: #0f172a;">Học ngoại ngữ &amp; Kỹ năng mới mỗi ngày ✨</div>
+                    <div style="display: flex; flex-direction: column; gap: 10px; width: 100%;">
+                      <div class="shield-badge">🛡 Không chia sẻ thông tin nhạy cảm</div>
+                      <div class="shield-badge">🤝 Luôn tôn trọng người khác</div>
+                    </div>
+                  </div>
+                  <div class="ig-post-footer">
+                    <div style="font-size: 20px; display: flex; align-items: center; gap: 12px;">
+                      <span id="k3-heart" style="display: inline-block;">❤️</span>
+                      <span>💬</span>
+                      <span>✈</span>
+                      <span id="k3-likes" style="font-size: 15px; font-weight: 700; margin-left: auto;">311 lượt thích</span>
+                    </div>
+                    <div id="k3-comment"><strong>lop.9a3.official</strong> Biến mạng xã hội thành công cụ học tập!</div>
+                  </div>
+                </div>
+              </div>
+              <div class="ig-right">
+                <div style="font-weight: 800; font-size: 16px;">hocsinh.9a3</div>
+                <div style="color: #737373; font-weight: 700; font-size: 14px;">Gợi ý kết nối lớp 9A3</div>
+                <div style="font-size: 14px; font-weight: 600;">✓ CLB Tiếng Anh 9A3</div>
+                <div style="font-size: 14px; font-weight: 600;">✓ Chia sẻ tài liệu 9A3</div>
+                <div style="font-size: 14px; font-weight: 600;">✓ Học nhóm cuối kỳ 9A3</div>
+                <div id="k3-msg-pill" class="ig-msg-pill">✈ Tin nhắn lớp 9A3</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scene 4: Thông điệp hành động -->
+      <section id="scene-4" class="scene clip" data-start="75.5" data-duration="15" data-track-index="0">
+        <div class="scene-bg scene-4-bg"></div>
+        <div class="scene-bg starfield"></div>
+        <div class="action-layout">
+          <div class="action-mosaic">
+            <div class="mosaic-tile">
+              <img src="./assets/images/img_study_desk.svg" alt="Học tập chủ động" />
+              <span>Chọn lọc điều hay</span>
+            </div>
+            <div class="mosaic-tile">
+              <img src="./assets/images/img_happy_students.svg" alt="Năng lượng tích cực" />
+              <span>Lan tỏa năng lượng tích cực</span>
+            </div>
+            <div class="mosaic-tile">
+              <img src="./assets/images/img_creative_work.svg" alt="Làm chủ thế giới số" />
+              <span>Làm chủ thế giới số</span>
+            </div>
+          </div>
+          <h2 class="action-quote">“Công nghệ là công cụ — Bạn mới là người làm chủ.”</h2>
+        </div>
+      </section>
+
+      <!-- Scene 5: Outro -->
+      <section id="scene-5" class="scene clip" data-start="90.5" data-duration="9.5" data-track-index="0">
+        <div class="scene-bg starfield"></div>
+        <div class="outro-overlay">
+          <h2 class="outro-thanks">Cảm ơn thầy cô và các bạn đã lắng nghe!</h2>
+          <div class="outro-credit">Design by: Hà Khánh Huyền - lớp 9A3</div>
+          <p class="outro-sub">Chủ đề: Học sinh dùng mạng xã hội thông minh</p>
+        </div>
+      </section>
+
+      <!-- Persistent Watermark -->
+      <div class="watermark">
+        <span class="watermark-dot"></span>
+        <span>Design by: Hà Khánh Huyền - lớp 9A3</span>
+      </div>
+
+      <!-- Audio Tracks -->
+      <audio id="audio-vo" class="clip" data-start="0" data-duration="100" data-track-index="1" data-volume="1.0" src="./assets/audio/voiceover.mp3"></audio>
+      <audio id="audio-bgm" class="clip" data-start="0" data-duration="100" data-track-index="2" data-volume="0.12" src="./assets/audio/bgm_tech.mp3"></audio>
+      <audio id="sfx-whoosh-1" class="clip" data-start="15.8" data-duration="0.80" data-track-index="3" data-volume="0.35" src="./assets/audio/sfx_whoosh_1.mp3"></audio>
+      <audio id="sfx-pop-1" class="clip" data-start="26.8" data-duration="0.25" data-track-index="3" data-volume="0.35" src="./assets/audio/sfx_pop.mp3"></audio>
+      <audio id="sfx-glitch" class="clip" data-start="30.6" data-duration="0.45" data-track-index="3" data-volume="0.32" src="./assets/audio/sfx_glitch.mp3"></audio>
+      <audio id="sfx-pop-2" class="clip" data-start="33.0" data-duration="0.25" data-track-index="3" data-volume="0.35" src="./assets/audio/sfx_pop.mp3"></audio>
+      <audio id="sfx-alert" class="clip" data-start="35.6" data-duration="0.55" data-track-index="3" data-volume="0.32" src="./assets/audio/sfx_alert.mp3"></audio>
+      <audio id="sfx-chime-1" class="clip" data-start="43.2" data-duration="0.90" data-track-index="3" data-volume="0.35" src="./assets/audio/sfx_chime.mp3"></audio>
+      <audio id="sfx-chime-2" class="clip" data-start="52.5" data-duration="0.90" data-track-index="3" data-volume="0.35" src="./assets/audio/sfx_chime.mp3"></audio>
+      <audio id="sfx-chime-3" class="clip" data-start="63.0" data-duration="0.90" data-track-index="3" data-volume="0.35" src="./assets/audio/sfx_chime.mp3"></audio>
+      <audio id="sfx-whoosh-2" class="clip" data-start="75.0" data-duration="0.80" data-track-index="3" data-volume="0.35" src="./assets/audio/sfx_whoosh_2.mp3"></audio>
+    </div>
+
+    <script type="module" src="./src/timeline.js"></script>
+  </body>
+</html>
